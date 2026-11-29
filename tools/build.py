@@ -310,9 +310,10 @@ def build_home(lang: str, c: dict) -> str:
     free = [n for n in c["novenas"] if n["is_free"]]
     jude = next((n for n in free if n["id"] == "novena-st-jude"), None)
     what = "".join(f"<p>{e(p)}</p>" for p in s["what_body"])
+    pace = "".join(f"<li><h3>{e(h)}</h3><p>{e(b)}</p></li>" for h, b in s["pace_items"])
     promise = "".join(f"<li><h3>{e(h)}</h3><p>{e(b)}</p></li>" for h, b in s["promise_items"])
     free_list = "".join(novena_card(lang, n, c, depth) for n in free)
-    shot_files = [("screen-today.png", 540, 500, 0), ("screen-2.png", 540, 960, 1)]
+    shot_files = [("screen-today.png", 540, 500, 0), ("screen-2.png", 540, 960, 1), ("screen-rosary.png", 540, 960, 2)]
     shots = "".join(
         f'<figure><img src="{r}assets/img/{f}" alt="{e(s["shot_alts"][i])}" '
         f'width="{w}" height="{h}" loading="lazy"></figure>'
@@ -339,6 +340,10 @@ def build_home(lang: str, c: dict) -> str:
 <section class="wrap">
   <h2>{e(s['section_promise'])}</h2>
   <ul class="promises">{promise}</ul>
+</section>
+<section class="wrap">
+  <h2>{e(s['section_pace'])}</h2>
+  <ul class="promises">{pace}</ul>
 </section>
 <section class="wrap">
   <h2>{e(s['section_free'])}</h2>
@@ -529,6 +534,11 @@ def build_press(lang: str) -> str:
         f'<li><a href="{r}assets/press/screenshot-{i}.png" download>'
         f'<img src="{r}assets/img/screen-{i}.png" alt="{e(s["shot_alts"][i - 1])}" width="540" height="960" loading="lazy">'
         f'{e(s["press_shot"])}</a></li>' for i in (2,))
+    shots += "".join(
+        f'<li><a href="{r}assets/press/{f}" download>'
+        f'<img src="{r}assets/press/{f}" alt="{e(s["press_new_alts"][j])}" width="540" height="960" loading="lazy">'
+        f'{e(s["press_shot"])}</a></li>'
+        for j, f in enumerate(("screenshot-today.png", "screenshot-today-light.png", "screenshot-rosary.png", "screenshot-angelus.png")))
     do = "".join(f"<li>{x}</li>" for x in s["press_do"])
     dont = "".join(f"<li>{x}</li>" for x in s["press_dont"])
     body = f"""
