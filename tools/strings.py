@@ -277,3 +277,21 @@ STRINGS['pt-BR']['press_facts'] = [
     (k, {'Idiomas': 'inglês, espanhol, português (Brasil), italiano, filipino, tailandês, suaíli',
          'Catálogo': '23 novenas em inglês, espanhol, português, italiano e filipino; 5 gratuitas em cada um. Também o Rosário, o Angelus, a preparação para a confissão e um plano de vida'}.get(k, v))
     for k, v in STRINGS['pt-BR']['press_facts']]
+
+# 1.3.0 screenshots: screen-today.png (Today with the resume capsule), screen-2.png (the Rosary),
+# press/screenshot-2.png (the paced daily prayer).
+STRINGS['en']['shot_alts'] = [
+    "The Today screen: day three of the Novena to St. Jude Thaddeus, paused at the reflection, with a Continue button and the intention For my mother's recovery",
+    "The Rosary in dark mode: the first Sorrowful Mystery, bead 3 of 10 lit on the bead string, with the Hail Mary",
+    "A day's prayer in dark mode: day three of the St. Jude novena on its Reflection section, with Continue to intention",
+]
+STRINGS['es']['shot_alts'] = [
+    "La pantalla Hoy: día tres de la Novena a San Judas Tadeo, en pausa en la reflexión, con un botón Continuar y la intención Por la recuperación de mi madre",
+    "El Rosario en modo oscuro: el primer misterio doloroso, la cuenta 3 de 10 encendida en el rosario, con el Avemaría",
+    "La oración de un día en modo oscuro: día tres de la novena a San Judas en la sección Reflexión, con Continuar a la intención",
+]
+STRINGS['pt-BR']['shot_alts'] = [
+    "A tela Hoje: dia três da Novena a São Judas Tadeu, pausada na reflexão, com um botão Continuar e a intenção Pela recuperação da minha mãe",
+    "O Rosário no modo escuro: o primeiro mistério doloroso, a conta 3 de 10 acesa no terço, com a Ave-Maria",
+    "A oração de um dia no modo escuro: dia três da novena a São Judas na seção Reflexão, com Continuar para a intenção",
+]
