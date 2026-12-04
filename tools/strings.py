@@ -279,7 +279,9 @@ STRINGS['pt-BR']['press_facts'] = [
     for k, v in STRINGS['pt-BR']['press_facts']]
 
 # 1.3.0 screenshots: screen-today.png (Today with the resume capsule), screen-2.png (the Rosary),
-# press/screenshot-2.png (the paced daily prayer).
+# press/screenshot-2.png (the same Rosary screen at full size: the press page previews screen-2.png
+# with shot_alts[1] and downloads screenshot-2.png, so the two must show the same screen).
+# shot_alts[2] is not used by any page.
 STRINGS['en']['shot_alts'] = [
     "The Today screen: day three of the Novena to St. Jude Thaddeus, paused at the reflection, with a Continue button and the intention For my mother's recovery",
     "The Rosary in dark mode: the first Sorrowful Mystery, bead 3 of 10 lit on the bead string, with the Hail Mary",
