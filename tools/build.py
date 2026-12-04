@@ -275,7 +275,7 @@ def app_jsonld(lang: str) -> dict:
         "@type": "MobileApplication",
         "name": "Novena",
         "operatingSystem": "Android",
-        "inLanguage": ["en", "es", "pt-BR", "it", "fil"],
+        "inLanguage": ["en", "es", "pt-BR", "it", "fil", "th", "sw"],
         "description": STRINGS[lang]["press_one_sentence"],
         "url": BASE_URL,
         "image": BASE_URL + "assets/img/icon-512.png",
@@ -311,6 +311,7 @@ def build_home(lang: str, c: dict) -> str:
     jude = next((n for n in free if n["id"] == "novena-st-jude"), None)
     what = "".join(f"<p>{e(p)}</p>" for p in s["what_body"])
     promise = "".join(f"<li><h3>{e(h)}</h3><p>{e(b)}</p></li>" for h, b in s["promise_items"])
+    more = "".join(f"<li><h3>{e(h)}</h3><p>{e(b)}</p></li>" for h, b in s["more_items"])
     free_list = "".join(novena_card(lang, n, c, depth) for n in free)
     shot_files = [("screen-today.png", 540, 500, 0), ("screen-2.png", 540, 960, 1)]
     shots = "".join(
@@ -339,6 +340,11 @@ def build_home(lang: str, c: dict) -> str:
 <section class="wrap">
   <h2>{e(s['section_promise'])}</h2>
   <ul class="promises">{promise}</ul>
+</section>
+<section class="wrap">
+  <h2>{e(s['section_more'])}</h2>
+  <ul class="promises">{more}</ul>
+  <p>{e(s['more_free'])}</p>
 </section>
 <section class="wrap">
   <h2>{e(s['section_free'])}</h2>
