@@ -91,6 +91,7 @@ h3 { font-family: var(--ui); font-size: 0.95rem; font-weight: 600; letter-spacin
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 1rem; }
 .site-footer nav a { color: var(--text); padding: 6px 0; }
 .site-footer p { margin: 0.4rem 0; max-width: 40rem; }
+.site-footer .social a { color: var(--text); padding: 6px 0; display: inline-block; }
 
 /* Home */
 .hero { background: linear-gradient(180deg, var(--bg-deep), var(--bg)); padding: 3rem 0 2.5rem; border-bottom: 1px solid var(--border); }

@@ -240,6 +240,7 @@ def page(*, lang: str, path: str, title: str, description: str, body: str,
       <a href="{home}press/">{e(s['footer_press'])}</a>
       <a href="{r}privacy.html">{e(s['footer_privacy'])}</a>
     </nav>
+    {social_links(s)}
     {lang_links}
     <p>{e(s['not_affiliated'])}</p>
     {f"<p>{e(s['play_trademark'])}</p>" if PLAY_LIVE else ""}
@@ -249,6 +250,21 @@ def page(*, lang: str, path: str, title: str, description: str, body: str,
 </body>
 </html>
 """
+
+
+# Novena's own accounts. Plain links only: no icons, embeds or widgets from these hosts,
+# so the page still loads nothing from anyone else (check.py rule 2).
+SOCIAL = [
+    ("Facebook", "https://www.facebook.com/getnovena"),
+    ("Instagram", "https://www.instagram.com/getnovena/"),
+    ("TikTok", "https://www.tiktok.com/@getnovenaapp"),
+    ("Pinterest", "https://www.pinterest.com/getnovena/"),
+]
+
+
+def social_links(s: dict) -> str:
+    links = " · ".join(f'<a href="{e(url)}" rel="me noopener">{name}</a>' for name, url in SOCIAL)
+    return f'<p class="social">{e(s["footer_follow"])} {links}</p>'
 
 
 def store_block(lang: str, depth: int, campaign: str, content: str | None,
