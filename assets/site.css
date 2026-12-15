@@ -19,37 +19,23 @@
 @font-face { font-family: "Sora"; src: url("fonts/sora-latin-ext-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 :root {
-  --bg: #F7F3EA;
-  --bg-deep: #EFE8D8;
-  --surface: rgba(255, 255, 255, 0.55);
-  --border: rgba(35, 31, 24, 0.12);
-  --text: #231F18;
-  --body: #332F29;
-  --muted: #776E58;
-  --accent: #8C6A1F;
-  --on-accent: #FFFBF0;
-  --accent-soft: rgba(140, 106, 31, 0.09);
-  --accent-border: rgba(140, 106, 31, 0.28);
+  /* Navy, the app's night tokens, for every visitor (owner request, 2026-12-15). Print keeps the light ones. */
+  --bg: #101426;
+  --bg-deep: #0C0F1E;
+  --surface: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.10);
+  --text: #F1ECE1;
+  --body: #DCD8CD;
+  --muted: #9A9FB6;
+  --accent: #E4CE95;
+  --on-accent: #161320;
+  --accent-soft: rgba(228, 206, 149, 0.09);
+  --accent-border: rgba(228, 206, 149, 0.28);
   --display: "Instrument Serif", Georgia, "Times New Roman", serif;
   --reading: "Newsreader", Georgia, "Times New Roman", serif;
   --ui: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --gutter: 16px;
   --measure: 38rem;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #101426;
-    --bg-deep: #0C0F1E;
-    --surface: rgba(255, 255, 255, 0.05);
-    --border: rgba(255, 255, 255, 0.10);
-    --text: #F1ECE1;
-    --body: #DCD8CD;
-    --muted: #9A9FB6;
-    --accent: #E4CE95;
-    --on-accent: #161320;
-    --accent-soft: rgba(228, 206, 149, 0.09);
-    --accent-border: rgba(228, 206, 149, 0.28);
-  }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -87,6 +73,11 @@ h3 { font-family: var(--ui); font-size: 0.95rem; font-weight: 600; letter-spacin
 .site-header nav { display: flex; gap: 18px; font-family: var(--ui); font-size: 0.9rem; }
 .site-header nav a { color: var(--text); text-decoration: none; padding: 10px 0; }
 .site-header nav a:hover { color: var(--accent); }
+.site-header nav[aria-label="Site"] { margin-left: auto; }
+.site-header .social-icons { gap: 4px; }
+.site-header .social-icons a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; color: var(--text); }
+.site-header .social-icons a:hover, .site-header .social-icons a:focus-visible { color: var(--accent); }
+.site-header .social-icons svg { width: 20px; height: 20px; fill: currentColor; }
 .site-footer { margin-top: 5rem; border-top: 1px solid var(--border); padding: 2rem 0 3rem; font-family: var(--ui); font-size: 0.82rem; color: var(--muted); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 1rem; }
 .site-footer nav a { color: var(--text); padding: 6px 0; }
@@ -187,11 +178,24 @@ details summary { cursor: pointer; font-family: var(--ui); font-size: 0.95rem; c
 .card-sub { font-family: var(--ui); font-size: 0.72rem; margin: 0; }
 .bulletin, .note { border-left: 2px solid var(--accent-border); padding-left: 12px; }
 @media print {
+  :root {
+  --bg: #F7F3EA;
+  --bg-deep: #EFE8D8;
+  --surface: rgba(255, 255, 255, 0.55);
+  --border: rgba(35, 31, 24, 0.12);
+  --text: #231F18;
+  --body: #332F29;
+  --muted: #776E58;
+  --accent: #8C6A1F;
+  --on-accent: #FFFBF0;
+  --accent-soft: rgba(140, 106, 31, 0.09);
+  --accent-border: rgba(140, 106, 31, 0.28);
+  }
   .screen-only, .site-header, .site-footer { display: none !important; }
   .print-sheet { break-after: page; margin: 0; max-width: none; }
   .poster { border: 0; min-height: 90vh; display: flex; flex-direction: column; justify-content: center; }
   .cards-sheet { grid-template-columns: repeat(2, 1fr); }
   .qr-card { break-inside: avoid; }
-  .site-header nav, .days-nav, .store, .site-footer nav, .to-top, .skip { display: none; }
+  .site-header nav, .social-icons, .days-nav, .store, .site-footer nav, .to-top, .skip { display: none; }
   body { background: #fff; color: #000; }
 }
