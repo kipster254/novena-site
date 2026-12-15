@@ -263,7 +263,7 @@ SOCIAL = [
 
 
 def social_links(s: dict) -> str:
-    links = " · ".join(f'<a href="{e(url)}" rel="me noopener">{name}</a>' for name, url in SOCIAL)
+    links = " · ".join(f'<a href="{e(url)}" rel="me noopener">{e(name)}</a>' for name, url in SOCIAL)
     return f'<p class="social">{e(s["footer_follow"])} {links}</p>'
 
 
