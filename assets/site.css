@@ -74,7 +74,7 @@ h3 { font-family: var(--ui); font-size: 0.95rem; font-weight: 600; letter-spacin
 .site-header nav a { color: var(--text); text-decoration: none; padding: 10px 0; }
 .site-header nav a:hover { color: var(--accent); }
 .site-header nav[aria-label="Site"] { margin-left: auto; }
-.site-header .social-icons { gap: 4px; }
+.site-header .social-icons { display: flex; gap: 4px; }
 .site-header .social-icons a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; color: var(--text); }
 .site-header .social-icons a:hover, .site-header .social-icons a:focus-visible { color: var(--accent); }
 .site-header .social-icons svg { width: 20px; height: 20px; fill: currentColor; }
