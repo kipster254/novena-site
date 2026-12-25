@@ -30,6 +30,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).parent))
 from strings import STRINGS  # noqa: E402
+import home as home_pages  # noqa: E402  (the seven home pages; see home.py)
 
 ROOT = Path(__file__).resolve().parent.parent
 APP = Path(os.environ.get("NOVENA_REPO", ROOT.parent / "novena")).resolve()
@@ -726,7 +727,8 @@ def main() -> None:
         # Clear this language's generated novena pages so a novena that stops
         # being free cannot leave its full text behind.
         shutil.rmtree(ROOT / pre / "novenas", ignore_errors=True)
-        write(pre + "index.html", build_home(lang, c)); urls.append(pre)
+        # The home page is home.py's (hero, walkthrough, what to expect); build_home() below is the pre-walkthrough page.
+        write(pre + "index.html", home_pages.render(lang)); urls.append(pre)
         write(pre + "novenas/index.html", build_index(lang, c)); urls.append(pre + "novenas/")
         for n in c["novenas"]:
             p = f"{pre}novenas/{slug(n['id'])}/"
@@ -737,6 +739,10 @@ def main() -> None:
         write(pre + "parish/index.html", build_parish(lang, c))
         write(pre + "parish-kit/index.html", build_kit(lang))
         write(pre + "press/index.html", build_press(lang)); urls.append(pre + "press/")
+    # Italian, Filipino, Thai and Kiswahili have a home page only.
+    for lang in home_pages.LANGS:
+        if lang not in LANGS:
+            write(home_pages.PREFIX[lang] + "index.html", home_pages.render(lang)); urls.append(home_pages.PREFIX[lang])
     urls.append("privacy.html")
     write("404.html", build_404())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
