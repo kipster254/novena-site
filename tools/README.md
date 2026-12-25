@@ -27,3 +27,26 @@ link is broken.
 
 Fonts: Instrument Serif, Newsreader and Sora, SIL Open Font License 1.1
 (`assets/fonts/OFL-*.txt`), files from `@fontsource/*@5.3.0`.
+
+## The home pages (seven languages)
+
+`tools/home.py` writes the home page in all seven app languages: `/`, `/es/`,
+`/pt-br/`, `/it/`, `/fil/`, `/th/`, `/sw/`. Each is the hero, a thirteen-screen
+walkthrough of the app, and what to expect. Italian, Filipino, Thai and
+Kiswahili have this page only; their navigation points at the English pages and
+says so. Copy is in `tools/home_strings.py` (machine-drafted translations, not
+yet read by a native speaker); header and footer strings for en, es and pt-BR
+still come from `strings.py`.
+
+```bash
+python3 tools/home.py                          # rewrite the seven pages and their sitemap entries
+SHOTS=/path/to/captures python3 tools/home.py  # also rebuild assets/img/walkthrough/ (needs Pillow)
+```
+
+`SHOTS` holds 1080x1920 PNG captures of the app, `<lang>/<frame>.png`, for the
+frames listed in `home_strings.FRAMES`. `build.py` calls `home.render()` for
+the home pages, so a full build keeps them; `build_home()` in `build.py` is the
+earlier page and is no longer written.
+
+Thai uses Noto Sans Thai (SIL Open Font License 1.1,
+`assets/fonts/OFL-notosansthai.txt`), loaded only on the Thai page.
