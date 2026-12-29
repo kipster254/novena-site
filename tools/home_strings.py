@@ -17,12 +17,12 @@ about iPhone.
 
 # Frame order of the walkthrough. Each step is (heading, body, alt text).
 FRAMES = ["today", "novena", "pray", "completion", "browse", "saint", "rosary",
-          "angelus", "confession", "prayers", "stations", "lent", "settings"]
+          "angelus", "confession", "mass", "prayers", "stations", "lent", "settings"]
 
 HOME = {
     "en": {
         "walk_heading": "A walk through the app",
-        "walk_intro": "Thirteen screens, in the order you would meet them. Every picture is the app itself.",
+        "walk_intro": "Fourteen screens, in the order you would meet them. Every picture is the app itself.",
         "steps": [
             ("Open to Today", "Today shows the novena you are praying, the day you are on and one button to pray it. If you miss a day, your progress stays where it was. There are no streaks to break.",
              "The Today screen: the Novena to St. Jude Thaddeus on day three of nine, with the saint's illustration and a Pray day three button"),
@@ -42,6 +42,8 @@ HOME = {
              "The Angelus: the first versicle, step one of eight"),
             ("Prepare for confession", "An examination of conscience by the Ten Commandments, the steps of the rite and an Act of Contrition. Nothing you examine is typed or saved. It helps you prepare; it does not replace the sacrament.",
              "Preparing for confession: the examination of conscience, starting with the first commandment"),
+            ('Follow the Mass', "A free guide, in the app's own words: how to prepare, what happens at each part and what to do, with the Anima Christi and an Act of Spiritual Communion. It is a companion, not the text of the Mass.",
+             'The guide to the Mass, on the During tab: the entrance and greeting, usually standing, then the Penitential Act'),
             ("Stations, psalms and prayers", "The Stations of the Cross, the seven Penitential Psalms, the Seven Sorrows of Mary, the Prayer before a Crucifix and a Litany of the Passion, all year and free for everyone.",
              "The list of Stations, psalms and prayers, each with its number of steps"),
             ("One station at a time", "Pray these step by step, one station or psalm to a screen, with Back and Next. Your place is kept if you leave. Prefer to scroll? Switch to Full text.",
@@ -73,7 +75,7 @@ HOME = {
     },
     "es": {
         "walk_heading": "Un recorrido por la app",
-        "walk_intro": "Trece pantallas, en el orden en que las encontrarás. Cada imagen es la app misma.",
+        "walk_intro": "Catorce pantallas, en el orden en que las encontrarás. Cada imagen es la app misma.",
         "steps": [
             ("Abre en Hoy", "Hoy muestra la novena que estás rezando, el día en que vas y un botón para rezarlo. Si un día se te pasa, tu avance queda donde estaba. No hay rachas que romper.",
              "La pantalla Hoy: la Novena a San Judas Tadeo en el día tres de nueve, con la ilustración del santo y el botón Rezar el día tres"),
@@ -93,6 +95,8 @@ HOME = {
              "El Ángelus: el primer versículo, paso uno de ocho"),
             ("Prepárate para la confesión", "Un examen de conciencia según los Diez Mandamientos, los pasos del rito y un acto de contrición. Nada de lo que examinas se escribe ni se guarda. Te ayuda a prepararte; no sustituye al sacramento.",
              "La preparación para la confesión: el examen de conciencia, desde el primer mandamiento"),
+            ("Sigue la Misa", "Una guía gratuita, con palabras propias de la app: cómo prepararte, qué ocurre en cada parte y qué hacer, con el Alma de Cristo y una comunión espiritual. Acompaña; no es el texto de la Misa.",
+             'La guía de la Misa, en la pestaña Durante: la entrada y el saludo, normalmente de pie, y luego el acto penitencial'),
             ("Vía Crucis, salmos y oraciones", "El Vía Crucis, los siete salmos penitenciales, los siete dolores de María y la oración ante un crucifijo, todo el año y gratis para todos.",
              "La lista de Vía Crucis, salmos y oraciones, cada uno con su número de pasos"),
             ("Una estación a la vez", "Reza estas oraciones paso a paso, una estación o un salmo por pantalla, con Atrás y Siguiente. Tu lugar queda guardado si sales. ¿Prefieres leer de corrido? Cambia a Texto completo.",
@@ -124,7 +128,7 @@ HOME = {
     },
     "pt-BR": {
         "walk_heading": "Um passeio pelo app",
-        "walk_intro": "Treze telas, na ordem em que você vai encontrá-las. Cada imagem é o próprio app.",
+        "walk_intro": "Catorze telas, na ordem em que você vai encontrá-las. Cada imagem é o próprio app.",
         "steps": [
             ("Abra em Hoje", "Hoje mostra a novena que você está rezando, o dia em que está e um botão para rezá-lo. Se você perder um dia, seu progresso fica onde estava. Não há sequências a quebrar.",
              "A tela Hoje: a Novena a São Judas Tadeu no dia três de nove, com a ilustração do santo e o botão Rezar o dia três"),
@@ -144,6 +148,8 @@ HOME = {
              "O Angelus: o primeiro versículo, passo um de oito"),
             ("Prepare-se para a confissão", "Um exame de consciência pelos Dez Mandamentos, os passos do rito e um ato de contrição. Nada do que você examina é escrito ou salvo. Ajuda você a se preparar; não substitui o sacramento.",
              "A preparação para a confissão: o exame de consciência, a partir do primeiro mandamento"),
+            ("Acompanhe a Missa", "Um guia gratuito, nas palavras do próprio app: como se preparar, o que acontece em cada parte e o que fazer, com a Alma de Cristo e uma comunhão espiritual. Acompanha; não é o texto da Missa.",
+             'O guia da Missa, na aba Durante: a entrada e a saudação, normalmente de pé, e depois o ato penitencial'),
             ("Via-Sacra, salmos e orações", "A Via-Sacra, os sete salmos penitenciais, as sete dores de Maria, a oração diante de um crucifixo e uma ladainha da Paixão, o ano todo e grátis para todos.",
              "A lista de Via-Sacra, salmos e orações, cada um com seu número de passos"),
             ("Uma estação de cada vez", "Reze essas orações passo a passo, uma estação ou um salmo por tela, com Voltar e Próximo. Seu lugar fica guardado se você sair. Prefere ler de uma vez? Mude para Texto completo.",
@@ -190,7 +196,7 @@ HOME = {
         "hero_line": "Trova il tuo santo. Prega la novena.<br>Nove giorni, uno alla volta.",
         "promise_line": "Nessun abbonamento. Nessun account. Nessuna pubblicità. Funziona senza connessione.",
         "walk_heading": "Un giro nell'app",
-        "walk_intro": "Tredici schermate, nell'ordine in cui le incontrerai. Ogni immagine è l'app stessa.",
+        "walk_intro": "Quattordici schermate, nell'ordine in cui le incontrerai. Ogni immagine è l'app stessa.",
         "steps": [
             ("Si apre su Oggi", "Oggi mostra la novena che stai pregando, il giorno a cui sei arrivato e un pulsante per pregarlo. Se salti un giorno, i tuoi progressi restano dov'erano. Non ci sono serie da non interrompere.",
              "La schermata Oggi: la Novena a San Giuda Taddeo al terzo giorno di nove, con l'illustrazione del santo e il pulsante per pregare il terzo giorno"),
@@ -210,6 +216,8 @@ HOME = {
              "L'Angelus: il primo versetto, passo uno di otto"),
             ("Preparati alla confessione", "Un esame di coscienza secondo i Dieci Comandamenti, i passi del rito e un atto di dolore. Nulla di ciò che esamini viene scritto o salvato. Ti aiuta a prepararti; non sostituisce il sacramento.",
              "La preparazione alla confessione: l'esame di coscienza, dal primo comandamento"),
+            ('Segui la Messa', "Una guida gratuita, con parole dell'app: come prepararsi, che cosa accade in ogni parte e che cosa fare, con l'Anima di Cristo e una comunione spirituale. Accompagna; non è il testo della Messa.",
+             "La guida alla Messa, nella scheda Durante: l'ingresso e il saluto, di solito in piedi, e poi l'atto penitenziale"),
             ("Via Crucis, salmi e preghiere", "La Via Crucis, i sette salmi penitenziali, i sette dolori di Maria e la preghiera davanti a un crocifisso, tutto l'anno e gratis per tutti.",
              "L'elenco di Via Crucis, salmi e preghiere, ciascuno con il numero dei passi"),
             ("Una stazione alla volta", "Prega queste preghiere passo dopo passo, una stazione o un salmo per schermata, con Indietro e Avanti. Se esci, il segno resta. Preferisci scorrere? Passa a Testo completo.",
@@ -256,7 +264,7 @@ HOME = {
         "hero_line": "Hanapin ang iyong santo. Dasalin ang nobena.<br>Siyam na araw, paisa-isa.",
         "promise_line": "Walang subscription. Walang account. Walang ads. Gumagana kahit offline.",
         "walk_heading": "Isang paglilibot sa app",
-        "walk_intro": "Labintatlong screen, ayon sa pagkakasunod-sunod na makikita mo. Ang bawat larawan ay ang app mismo.",
+        "walk_intro": "Labing-apat na screen, ayon sa pagkakasunod-sunod na makikita mo. Ang bawat larawan ay ang app mismo.",
         "steps": [
             ("Magbubukas sa Ngayon", "Ipinapakita ng Ngayon ang nobenang dinarasal mo, ang araw na kinaroroonan mo at isang button para dasalin ito. Kung may araw na nalaktawan mo, mananatili ang iyong progreso kung nasaan ito. Walang sunod-sunod na bilang na masisira.",
              "Ang screen na Ngayon: ang Nobena kay San Judas Tadeo sa ikatlong araw ng siyam, may larawan ng santo at button para dasalin ang ikatlong araw"),
@@ -276,6 +284,8 @@ HOME = {
              "Ang Angelus: ang unang taludtod, unang hakbang sa walo"),
             ("Maghanda para sa kumpisal", "Isang pagsusuri ng budhi ayon sa Sampung Utos, ang mga hakbang ng ritwal at isang Pagsisisi. Walang anumang sinusuri mo ang isinusulat o sine-save. Tumutulong ito sa paghahanda; hindi nito pinapalitan ang sakramento.",
              "Ang paghahanda sa kumpisal: ang pagsusuri ng budhi, simula sa unang utos"),
+            ("Sundan ang Misa", "Isang libreng gabay, sa sariling salita ng app: paano maghanda, ano ang nangyayari sa bawat bahagi at ano ang gagawin, kasama ang Kaluluwa ni Kristo at isang espirituwal na komunyon. Gabay ito sa pagsunod sa Misa; hindi ito ang teksto ng Misa.",
+             'Ang gabay sa Misa, sa tab na Sa Misa: ang pagpasok at pagbati, karaniwang nakatayo, at pagkatapos ang Pagsisisi sa kasalanan'),
             ("Daan ng Krus, mga salmo at panalangin", "Ang Daan ng Krus, ang pitong Salmo ng Pagsisisi, ang Pitong Hapis ni Maria, ang Panalangin sa harap ng Krusipiho at isang Litanya ng Pasyon, buong taon at libre para sa lahat. Sa ngayon, nasa Ingles ang mga panalanging ito.",
              "Ang listahan ng Daan ng Krus, mga salmo at panalangin, bawat isa ay may bilang ng hakbang"),
             ("Isang istasyon sa bawat pagkakataon", "Dasalin ang mga ito nang hakbang-hakbang, isang istasyon o salmo sa bawat screen, may Bumalik at Susunod. Nakatanda ang iyong lugar kung aalis ka. Mas gusto mong mag-scroll? Lumipat sa Buong teksto.",
@@ -322,7 +332,7 @@ HOME = {
         "hero_line": "ค้นหานักบุญของคุณ สวดนพวาร<br>เก้าวัน ทีละวัน",
         "promise_line": "ไม่มีค่าสมาชิก ไม่ต้องมีบัญชี ไม่มีโฆษณา ใช้งานได้แบบออฟไลน์",
         "walk_heading": "พาชมแอป",
-        "walk_intro": "สิบสามหน้าจอ เรียงตามลำดับที่คุณจะได้พบ ทุกภาพคือตัวแอปจริง",
+        "walk_intro": "สิบสี่หน้าจอ เรียงตามลำดับที่คุณจะได้พบ ทุกภาพคือตัวแอปจริง",
         "steps": [
             ("เปิดมาที่ วันนี้", "หน้า วันนี้ แสดงนพวารที่คุณกำลังสวด วันที่คุณสวดมาถึง และปุ่มเดียวสำหรับสวด หากคุณพลาดไปวันหนึ่ง ความคืบหน้าของคุณยังอยู่ที่เดิม ไม่มีการนับสถิติต่อเนื่องให้ต้องกังวล",
              "หน้าจอ วันนี้: นพวารนักบุญยูดา ทัดเดโอ วันที่สามจากเก้าวัน พร้อมภาพประกอบของนักบุญและปุ่มสวดวันที่สาม"),
@@ -342,6 +352,8 @@ HOME = {
              "บททูตสวรรค์แจ้งข่าว: ข้อแรก ขั้นที่หนึ่งจากแปด"),
             ("เตรียมตัวรับศีลอภัยบาป", "การพิจารณามโนธรรมตามพระบัญญัติสิบประการ ขั้นตอนของพิธี และบทแสดงความทุกข์ สิ่งที่คุณพิจารณาจะไม่ถูกพิมพ์หรือบันทึกไว้ ส่วนนี้ช่วยคุณเตรียมตัว ไม่ได้ใช้แทนศีลศักดิ์สิทธิ์",
              "การเตรียมตัวรับศีลอภัยบาป: การพิจารณามโนธรรม เริ่มจากพระบัญญัติประการแรก"),
+            ("ร่วมมิสซาอย่างเข้าใจ", "คู่มือฟรี เขียนด้วยถ้อยคำของแอปเอง: วิธีเตรียมตัว สิ่งที่เกิดขึ้นในแต่ละภาค และสิ่งที่ต้องทำ พร้อมบท Anima Christi และบทรับศีลมหาสนิทด้วยความปรารถนา เป็นคู่มือประกอบ ไม่ใช่บทพิธีมิสซา",
+             'คู่มือร่วมมิสซา ในแท็บระหว่างมิสซา: การแห่เข้าและการทักทาย โดยปกติยืน ตามด้วยการสารภาพความผิด'),
             ("มรรคาศักดิ์สิทธิ์ เพลงสดุดี และบทภาวนา", "มรรคาศักดิ์สิทธิ์และเพลงสดุดีสำนึกผิดเจ็ดบทมีเป็นภาษาไทย บทภาวนาอื่น ๆ แสดงเป็นภาษาอังกฤษ ใช้ได้ตลอดปีและฟรีสำหรับทุกคน",
              "รายการมรรคาศักดิ์สิทธิ์ เพลงสดุดี และบทภาวนา แต่ละบทบอกจำนวนขั้น"),
             ("ทีละสถาน", "สวดบทเหล่านี้ทีละขั้น หนึ่งสถานหรือหนึ่งเพลงสดุดีต่อหนึ่งหน้าจอ มีปุ่มย้อนกลับและถัดไป แอปจำตำแหน่งไว้หากคุณออกไป หากอยากเลื่อนอ่านต่อเนื่อง ให้เปลี่ยนเป็น ข้อความทั้งหมด",
@@ -388,7 +400,7 @@ HOME = {
         "hero_line": "Mtafute mtakatifu wako. Sali novena.<br>Siku tisa, moja baada ya nyingine.",
         "promise_line": "Hakuna usajili wa malipo. Hakuna akaunti. Hakuna matangazo. Inafanya kazi bila mtandao.",
         "walk_heading": "Ziara ndani ya programu",
-        "walk_intro": "Skrini kumi na tatu, kwa mpangilio utakaozikuta. Kila picha ni programu yenyewe.",
+        "walk_intro": "Skrini kumi na nne, kwa mpangilio utakaozikuta. Kila picha ni programu yenyewe.",
         "steps": [
             ("Inafunguka kwenye Leo", "Leo inaonyesha novena unayosali, siku uliyofikia na kitufe kimoja cha kuisali. Ukikosa siku, maendeleo yako hubaki pale yalipokuwa. Hakuna mfululizo wa kuvunjika.",
              "Skrini ya Leo: Novena kwa Mtakatifu Yuda Tadei, siku ya tatu kati ya tisa, pamoja na mchoro wa mtakatifu na kitufe cha kusali siku ya tatu"),
@@ -408,6 +420,8 @@ HOME = {
              "Malaika wa Bwana: mstari wa kwanza, hatua ya kwanza kati ya nane"),
             ("Jiandae kwa kitubio", "Utafiti wa dhamiri kwa Amri Kumi, hatua za ibada na Sala ya Majuto. Hakuna unachokichunguza kinachoandikwa wala kuhifadhiwa. Hukusaidia kujiandaa; hakichukui nafasi ya sakramenti.",
              "Maandalizi ya kitubio: utafiti wa dhamiri, kuanzia amri ya kwanza"),
+            ("Fuata Misa", "Mwongozo wa bure, kwa maneno ya programu yenyewe: jinsi ya kujiandaa, yanayotokea katika kila sehemu na la kufanya, pamoja na Roho ya Kristo na Komunyo ya kiroho. Ni mwongozo wa kufuata Misa; si maandishi ya Misa.",
+             'Mwongozo wa Misa, kwenye kichupo cha Misa: kuingia na salamu, kwa kawaida kusimama, kisha kukiri dhambi'),
             ("Njia ya Msalaba, zaburi na sala", "Njia ya Msalaba na Mateso Saba ya Bikira Maria ziko kwa Kiswahili; sala nyingine huonyeshwa kwa Kiingereza. Zinapatikana mwaka mzima na ni bure kwa wote.",
              "Orodha ya Njia ya Msalaba, zaburi na sala, kila moja ikiwa na idadi ya hatua zake"),
             ("Kituo kimoja kwa wakati", "Sali sala hizi hatua kwa hatua, kituo kimoja kwa kila skrini, kwa vitufe vya Rudi na Endelea. Mahali pako huhifadhiwa ukiondoka. Unapendelea kusoma mfululizo? Badili kwenda Maandishi yote.",

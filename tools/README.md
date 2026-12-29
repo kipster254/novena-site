@@ -31,7 +31,7 @@ Fonts: Instrument Serif, Newsreader and Sora, SIL Open Font License 1.1
 ## The home pages (seven languages)
 
 `tools/home.py` writes the home page in all seven app languages: `/`, `/es/`,
-`/pt-br/`, `/it/`, `/fil/`, `/th/`, `/sw/`. Each is the hero, a thirteen-screen
+`/pt-br/`, `/it/`, `/fil/`, `/th/`, `/sw/`. Each is the hero, a fourteen-screen
 walkthrough of the app, and what to expect. Italian, Filipino, Thai and
 Kiswahili have this page only; their navigation points at the English pages and
 says so. Copy is in `tools/home_strings.py` (machine-drafted translations, not
